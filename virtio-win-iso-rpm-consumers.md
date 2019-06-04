@@ -13,6 +13,8 @@ This page tracks some details on how different tools are consuming the virtio-wi
 * NSIS code, indicates what drivers it actually handles: https://gitlab.freedesktop.org/spice/win32/spice-nsis/blob/master/win-guest-tools.nsis
 * Uses extracted virtio-win.iso content as input
 * Generates public spice-guest-tools.exe and ovirt specific ovirt-guest-tools.iso
+  * ovirt infact uses a forked copy of this called ovirt-wgt (windows guest tools)
+  * ovirt-wgt code: https://gerrit.ovirt.org/#/admin/projects/ovirt-wgt
 
 ### libosinfo/gnome-boxes
 * Uses drivers for windows unattended installs
